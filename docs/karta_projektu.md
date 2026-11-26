@@ -21,7 +21,8 @@ Wersja: [1 po P1 / 2 po P2] · Data: [2026-11-26]
 
 Wklejcie metryczkę z notatnika `00_start.ipynb`. Mapę `00_start_mapa.png` z folderu `GeoAI_projekt` na Dysku wgrajcie do folderu `wyniki` i wstawcie tu kod `![Mapa z testu danych](../wyniki/00_start_mapa.png)`.
 
-[metryczka]
+<img width="879" height="292" alt="image" src="https://github.com/user-attachments/assets/9cc3da09-fd5e-4956-88b7-e9de1514d874" />
+
 
 ## Wskazówki
 
