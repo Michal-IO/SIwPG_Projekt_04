@@ -1,21 +1,21 @@
 # Karta projektu
 
-Wersja: [1 po P1 / 2 po P2] · Data: [rrrr-mm-dd]
+Wersja: [1 po P1 / 2 po P2] · Data: [2026-11-26]
 
 | Pole | Wasza odpowiedź |
 | --- | --- |
-| Zespół (imiona, loginy GitHub) | |
-| Temat (numer z listy albo własny) | |
-| Pytanie i odbiorca | |
-| Obszar i jednostka analizy | |
-| Zmienna celu i źródło etykiet | |
-| Dane: źródła, okres, format, licencja, dostęp | |
-| Cechy (wstępna lista) | |
-| Model bazowy i model AI | |
-| Miara sukcesu | |
-| Walidacja: jak dzielicie dane i dlaczego | |
-| Produkt GIS: warstwa i mapa | |
-| Ryzyka i plan B | |
+| Zespół (imiona, loginy GitHub) | Mateusz Sobiecki MateuszSO48, Michał Wilk Michal-IO|
+| Temat (numer z listy albo własny) | 4. Zajętość parkingów P+R z ortofotomapy|
+| Pytanie i odbiorca | Czy istnieje potrzeba powiększenia powierzchni parkingowej w Krakowie, odbiorcą jest zarząd transportu publicznego w Krakowie|
+| Obszar i jednostka analizy | Kraków, wszystkie dostępne parkingi na tym obszarze|
+| Zmienna celu i źródło etykiet | liczba dostępnych miejsc parkingowy,  ortofotomapa GUGIK|
+| Dane: źródła, okres, format, licencja, dostęp | Ortofotomapa GUGIK w obszarze Krakowa, OSM, BDOT10K|
+| Cechy (wstępna lista) | dostępność miejsca, liczba miejsc|
+| Model bazowy i model AI | zliczenie aut na parkingu z wykorzystaniem ortofotomapy, detektor YOLO|
+| Miara sukcesu | ile średnio miejsc parkingowych jest dostępnych na danym parkingu|
+| Walidacja: jak dzielicie dane i dlaczego | podział danych względem dzielnic Krakowa|
+| Produkt GIS: warstwa i mapa | warstwa GeoPackage z danymi parkingami|
+| Ryzyka i plan B | nieprawidłowe dane dla poszczególnych zobrazowań|
 
 ## Szybki test danych (P1)
 
